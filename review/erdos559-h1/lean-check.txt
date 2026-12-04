@@ -1,0 +1,358 @@
+Lean 4.33.1
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Axiom reports from the sibling Lean check logs, in dependency order.
+
+[CycleDensityThreshold.lean]
+'Erdos559.CycleDensity.eventually_large_candidate_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDensity.eventually_counting_log_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDensity.eventually_counting_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDensity.eventually_arm_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDensity.eventually_rounded_arm_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDensity.eventually_rounded_arm_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDensity.eventually_uniform_neighbor_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleArmScales.lean]
+'Erdos559.CycleArmScales.eventually_reserved_arm_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmScales.long_cycle_tolerances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmScales.middle_degree_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmScales.column_coefficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CyclePathClosure.lean]
+'Erdos559.CyclePathClosure.close_cycle_of_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CyclePathClosure.close_cycle_of_reachable_endpoints' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CyclePathClosure.cycle_of_reserved_arms_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleLongClosure.lean]
+'Erdos559.CycleLongClosure.reservedArmsPath_of_middle_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongClosure.along_of_ordered_edges' depends on axioms: [propext, Quot.sound]
+
+[CycleDisjointLists.lean]
+'Erdos559.CycleDisjointLists.exists_disjoint_trimming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDisjointLists.short_cycle_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDisjointLists.short_cycle_uniform_trim_fraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleDisjointLists.embed_cycle_of_disjoint_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleDisjointLists.list_cycle_iff_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleArmReservations.lean]
+'Erdos559.CycleArmReservations.reserve_long_cycle_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleRegularSlicing.lean]
+'Erdos559.CycleRegularSlicing.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleRegularSlicing.slice_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleRegularSlicing.slice_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleLongGeometry.lean]
+'Erdos559.CycleLongGeometry.reserve_for_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongGeometry.pair_regular_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongGeometry.rightIndex_step' depends on axioms: [propext, Quot.sound]
+
+[DegreeCleaning.lean]
+'Ram559Cleaning.simultaneous_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ram559Cleaning.lemma38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleArmCleaning.lean]
+'Erdos559.CycleArmCleaning.few_bad_into_sublist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmCleaning.clean_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmCleaning.clean_arm_backwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleArmReachability.lean]
+'Erdos559.CycleArmReachability.exists_layered_path_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmReachability.forward_missing_lt_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmReachability.reachable_card_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmReachability.terminal_exceptions_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmReachability.terminal_exceptions_lt_of_two_stage_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleArmReachability.exists_shared_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleBucketPairs.lean]
+'Erdos559.CycleBucketPairs.exists_disjoint_incidence_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleBucketPairs.exists_disjoint_anchor_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleBucketCapacities.lean]
+'Erdos559.CycleBucketCapacities.capacity_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleBucketCapacities.capacity_test_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleBucketCapacities.eventually_terminal_capacity_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCommonNeighbors.lean]
+'Erdos559.CycleCommonNeighbors.prob_containsEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighbors.indep_containsEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighbors.indep_commonNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighbors.prob_commonNeighbor_two_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighbors.prob_commonNeighbor_union_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighbors.indep_commonNeighbor_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleFirstFreeBuckets.lean]
+'Erdos559.CycleFirstFreeBuckets.blocked_bucket_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleFirstFreeBuckets.overflow_from_next_bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleFirstFreeBuckets.exists_available_from_occupancy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleFirstFreeBuckets.first_free_step_of_occupancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleFirstFreeBuckets.first_free_step_of_common_neighbor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleArmStarGrowth.lean]
+'Erdos559.CycleArmStarGrowth.forward_card_of_shared_anchor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleArmStarGrowth.arm_reachability_of_shared_anchor_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCommonNeighborTail.lean]
+'Erdos559.CycleCommonNeighborTail.indicator_count_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighborTail.commonNeighbor_union_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighborTail.activation_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighborTail.commonNeighbor_union_uniform_at_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighborTail.compare_outside_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighborTail.mean_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCommonNeighborUniform.lean]
+'Erdos559.CycleCommonNeighborUniform.ordered_pair_test_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighborUniform.measure_ordered_pair_test_union_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighborUniform.measure_ordered_pair_test_union_le_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighborUniform.two_exp_neg_mul_le_inverse_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighborUniform.measure_ordered_pair_test_union_le_one_eighth_of_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighborUniform.ordered_pair_test_enumerates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCommonNeighborUniform.measure_pair_family_union_le_one_eighth_of_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCommonNeighborFullUniform.lean]
+'Erdos559.CycleCommonNeighborFullUniform.badFamily_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCommonNeighborFullUniform.badGraphs_measure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleSharedAnchor.lean]
+'Erdos559.CycleSharedAnchor.prob_sharedAnchor_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleSharedAnchor.indep_sharedAnchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleSharedAnchor.sharedAnchor_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleSharedAnchorUniform.lean]
+'Erdos559.CycleSharedAnchorUniform.fixed_star_lower_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleSharedAnchorUniform.uniform_star_lower_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleSharedAnchorUniform.outsideCount_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleAmbientBounds.lean]
+'Erdos559.CycleAmbientBounds.disjoint_family_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleAmbientBounds.outside_star_le_common_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleAmbientBounds.shared_anchor_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CyclePreparedArms.lean]
+'Erdos559.CyclePreparedArms.prepare_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CyclePreparedArms.common_prepared_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CyclePreparedArms.eventually_logarithmic_arm_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleMiddleProfile.lean]
+'Erdos559.CycleMiddleProfile.middle_profile_of_prepared_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleLongAmbientEvent.lean]
+'Erdos559.CycleLongAmbientEvent.measure_ordered_tests_le_geometric_of_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleLongAmbientEvent.disjoint_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongAmbientEvent.star_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongAmbientEvent.joint_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongAmbientEvent.eventually_joint_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleArmColumnCap.lean]
+'Erdos559.CycleArmColumnCap.interedges_eq_row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.rectangle_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.uniform_failure_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.uniform_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.eventually_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.eventually_uniform_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.eventually_long_failure_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.column_fits_of_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.longGood_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleArmColumnCap.eventually_long_profile_failure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleLongArmAssembly.lean]
+'Erdos559.CycleLongArmAssembly.prepare_middle_of_regular_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleMiddleCleaned.lean]
+'Erdos559.CycleMiddleCleaned.clean_middle_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleMiddleScales.lean]
+'Erdos559.CycleMiddleScales.exists_last_bucket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleMiddleScales.eventually_partition_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleMiddleScales.eventually_middle_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleBucketPartition.lean]
+'Erdos559.CycleBucketPartition.exists_partition_with_large_slices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleGreedyPath.lean]
+'Erdos559.CycleGreedyPath.Prefix.skipped_in_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleGreedyPath.Prefix.exists_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleGreedyPath.exists_path_of_first_free_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleMiddlePath.lean]
+'Erdos559.CycleMiddlePath.DisjointWindow.of_goodGraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleMiddlePath.exists_rooted_middle_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleMiddlePartition.lean]
+'Erdos559.CycleMiddlePartition.partition_middle_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleMiddlePartition.exists_middle_path_of_min_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleLongEmbedding.lean]
+'Erdos559.CycleLongEmbedding.long_cycle_of_prepared_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCloseProfile.lean]
+'Erdos559.CycleCloseProfile.close_middle_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleEmbeddingReduction.lean]
+'Erdos559.CycleEmbedding.nested_h1_of_ambient_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleReservedEventBridge.lean]
+'Erdos559.CycleReservedEventBridge.reservedPathInput_of_deterministic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleReservedEventBridge.nested_h1_of_counting_and_deterministic_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleLongH1.lean]
+'Erdos559.CycleLongH1.deterministic_reserved_path_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongH1.reserved_path_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleLongH1.nested_h1_of_bounded_counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCountingInduceLists.lean]
+'Erdos559.CycleCountingInduceLists.card_union_cycle_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingInduceLists.embed_of_induced_counting' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleInducedCountingLaw.lean]
+'Erdos559.CycleInducedCountingLaw.measurePreserving_induce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleInducedCountingLaw.measureReal_induce_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCountingUnionBound.lean]
+'Erdos559.CycleCounting.subset_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleShortCountingScales.lean]
+'Erdos559.CycleShortCountingScales.power_threshold_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleShortCountingScales.exponential_subset_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleShortCountingScales.length_union_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleShortCountingScales.common_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleShortCounting.lean]
+'Erdos559.CycleShortCounting.bounded_counting_input_of_fixed_spanning' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleShortCounting.nested_h1_of_fixed_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCountingThinning.lean]
+'Erdos559.CycleCountingThinning.lowerRegular_of_sparseRegular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingThinning.sparseRegular_of_small_edge_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCountingPartition.lean]
+'Erdos559.CycleCountingPartition.card_orderedPartition_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingPartition.cover_of_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingPartition.measureReal_partition_union_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingPartition.absorb_partition_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingPartition.spanning_threshold_to_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingPartition.spanningExponentialBound_of_fixedPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingPartition.fixedSpanningCountingInput_of_fixedPartition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingPartition.nested_h1_of_fixed_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCountingCore.lean]
+'Erdos559.CycleCounting.choose_le_pow_ratio_mul_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCounting.choose_neighborhood_support_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCounting.marked_neighborhood_choices_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCounting.exists_deletion_of_bad_group_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCounting.closing_choices_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCountingDeletion.lean]
+'Erdos559.CycleCountingDeletion.count_disjoint_of_no_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingDeletion.measure_no_deletion_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingDeletion.binomial_measure_no_deletion_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCountingDeletion.binomial_measure_no_grouped_deletion_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCountingExposure.lean]
+'Erdos559.CycleCounting.bernoulli_exposure_union_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCounting.measurePreserving_graph_exposure_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos559.CycleCounting.measurePreserving_subgraph_exposure_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleTwoDensity.lean]
+'Erdos559.CycleTwoDensity.card_edges_lt_of_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleTwoDensity.cycle_proper_subgraph_ratio_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleTwoDensity.cycle_two_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleTwoDensity.inv_cycle_two_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCountingOverlap.lean]
+'Erdos559.CycleCountingOverlap.canonical_edge_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingOverlap.canonical_overlap_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingOverlap.one_le_overlap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingOverlap.overlap_contribution_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingOverlap.canonical_pair_contribution_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCountingRichEdges.lean]
+'Erdos559.CycleCounting.rich_edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+[CycleCountingSecondMoment.lean]
+'Erdos559.CycleCountingSecondMoment.card_pairs_of_mask_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos559.CycleCountingSecondMoment.expected_rooted_pair_count_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+[CycleCountingTruncatedMoment.lean]
+'Erdos559.CycleCountingTruncatedMoment.binomial_measure_no_rooted_pair_deletion_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
